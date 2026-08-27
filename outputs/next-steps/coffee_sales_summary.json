@@ -1,0 +1,45 @@
+{
+  "source_rows": 1000,
+  "total_revenue": 45134.255,
+  "orders": 957,
+  "order_lines": 1000,
+  "customers": 913,
+  "products": 48,
+  "countries": 3,
+  "date_start": "2019-01-02",
+  "date_end": "2022-08-19",
+  "average_order_value": 47.16223092998955,
+  "revenue_per_customer": 49.43510952902519,
+  "best_month": "2020-02-01",
+  "best_month_revenue": 1798.34,
+  "worst_month": "2022-08-01",
+  "worst_month_revenue": 244.24499999999998,
+  "top_country": "United States",
+  "top_country_revenue": 35638.884999999995,
+  "top_country_share": 0.7896194365011674,
+  "top5_share": 0.032633971691789304,
+  "top10_share": 0.057617102575416385,
+  "unmatched": {
+    "customers": 0,
+    "products": 0
+  },
+  "sales_reconciliation_max_abs": 0.0,
+  "loyalty": [
+    {
+      "Loyalty Card": "No",
+      "revenue": 24216.405,
+      "orders": 493,
+      "customers": 470,
+      "aov": 49.120496957403645,
+      "orders_per_customer": 1.048936170212766
+    },
+    {
+      "Loyalty Card": "Yes",
+      "revenue": 20917.85,
+      "orders": 464,
+      "customers": 443,
+      "aov": 45.08157327586206,
+      "orders_per_customer": 1.0474040632054176
+    }
+  ]
+}
